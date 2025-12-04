@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--css-->
+    <link rel="stylesheet" href="style.css">
+    <!--ikonlar-->
+    <link href='https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet"  href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+    <link rel="icon" type="image/x-icon" href="fenertodo.png">
+
+    <title>Todolist</title>
+
+    <style>
+.date-time {
+    margin-top: 5px;
+    font-size: 15px !important; /* tarih ve saat fontu */
+}
+
+.datetime-info p {
+    margin: 0; /* tarih ve saat bilgisi içindeki paragrafın kenar boşluklarını kaldırır */
+}
+.favorite.favorited { 
+    background-color: rgb(255, 255, 0); /* favori buton rengi */
+}
+
+    </style>
+</head>
+
+<body>
+    
+    <!--container-->
+    <div class="container">
+        <!--input ve ekleme butonu-->
+        <header>
+            <h1>Todo List</h1>
+
+            <div class="input-section">
+                <input id="todo-input" type="text" placeholder="📑 Add your todo here.." class="input w-full max-w-xs" />
+                <button id="add-button" class="btn btn-add ">
+                    <i class="bx bx-plus bx-sm"></i>
+                </button>
+            </div>
+
+        </header>
+
+        <!--silme butonları-->
+
+        <div class="todos-filter">
+
+            <button id="delete-selected" class="btn btn-ghost delete-selected-btn">
+                Delete Selected
+            </button>
+            <button id="delete-all" class="btn btn-ghost delete-all-btn">
+                Delete All
+            </button>
+        </div>
+        
+
+
+        <!--tüm todoları ekleyen dinamik sınıf-->
+           
+            <ul id="all-todos" class="todos-list"></ul>
+       
+
+
+        <!--filtreler için açılır menü-->
+        <div class="filters">
+            <div class="dropdown">
+                <button class="dropbtn">Filter</button>
+                <div class="dropdown-content">
+                    <a href="#" id="all">All</a>
+                    <a href="#" id="rem">Pending</a>
+                    <a href="#" id="com">Completed</a>
+                </div>
+            </div>
+
+            <!--tamamlanan taskleri ve kalanları gösterir-->
+            <div class="completed-task">
+                <p>Completed: <span id="c-count">0</span></p>
+            </div>
+            <div class="remaining-task">
+                <p>Total Tasks: <span id="r-count">0</span></p>
+            </div>
+        </div>
+        
+    </div>
+<!--sol köşe bilgilendirme ve iletişim-->
+    <div class="footer">   
+        <div class="social_media">
+            <a href="contact.html"target="_blank"class="item">
+                <i class="fa fa-info"></i>
+            </a>
+            <a href="https://www.instagram.com/frknzturk/"target="_blank" class="item">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/furkan-%C3%B6zt%C3%BCrk-3b82ab21a/"target="_blank" class="item">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+        </div>
+    </div>
+    
+    
+    
+    <!--js-->
+    <script src="index.js"></script>
+
+
+    
+</body>
+
+</html>

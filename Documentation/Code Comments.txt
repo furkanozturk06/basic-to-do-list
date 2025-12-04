@@ -1,0 +1,1 @@
+We added code comments as comment lines between the lines of code while writing the code.If you want to see, you can open index.html, index.js, style.css with a source-code editor.
